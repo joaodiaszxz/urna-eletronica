@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Avatar fictício azul">
+  <circle cx="60" cy="60" r="60" fill="#d9efff"/>
+  <circle cx="60" cy="43" r="22" fill="#1769aa"/>
+  <path d="M20 112c4-26 19-40 40-40s36 14 40 40" fill="#1769aa"/>
+</svg>

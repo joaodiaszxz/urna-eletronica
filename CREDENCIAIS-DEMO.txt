@@ -1,0 +1,30 @@
+CREDENCIAIS DE DEMONSTRACAO
+
+Estas contas sao ficticias e sao inseridas por database/seed.sql.
+Senha comum das contas de demonstracao: password
+
+ADMINISTRADOR
+Nome: Administrador Ficticio
+Identificador de login: admin@exemplo.invalid (e-mail)
+Senha: password
+
+ELEITORES
+Nome: Eleitor Ficticio Um
+Identificador de login: ELEITOR001
+Senha: password
+Estado inicial: ativo e ainda nao votou
+
+Nome: Eleitor Ficticio Dois
+Identificador de login: ELEITOR002
+Senha: password
+Estado inicial: ativo e ainda nao votou
+
+Nome: Eleitor Ficticio Bloqueado
+Identificador de login: ELEITOR003
+Senha: password
+Estado inicial: bloqueado; nao pode entrar para votar enquanto estiver bloqueado
+
+AVISO
+Este projeto e apenas uma simulacao didatica. As credenciais sao publicas e
+previsiveis de proposito; nao as reutilize nem use este sistema em eleicoes
+reais ou em producao.
